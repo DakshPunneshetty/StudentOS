@@ -99,9 +99,7 @@ elif days_left == 0:
 # API KEY
 # -----------------------------------
 
-api_key = st.text_input(
-    "Enter your Groq API Key",
-    type="password"
+api_key = st.secrets["GROQ_API_KEY"]
 )
 
 # -----------------------------------
