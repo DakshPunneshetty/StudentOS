@@ -100,7 +100,7 @@ elif days_left == 0:
 # -----------------------------------
 
 api_key = st.secrets["GROQ_API_KEY"]
-)
+
 
 # -----------------------------------
 # IF API KEY EXISTS
